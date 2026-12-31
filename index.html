@@ -1,7 +1,38 @@
-<html>
-<center>3
-latihan 2 ini baru di edit
-<button>
-save lat 2
-</center>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet"href="style.css">
+  <title>Login Admin</title>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+</head>
+<body>
+  <main class="card">
+    <div class="logo">🔐</div>
+    <h1>LOGIN ADMIN</h1>
+    <p class="sub">Masukkan username dan password Anda</p>
+
+    <form id="loginForm">
+      <label for="username">Username</label>
+      <input id="username" type="text" autocomplete="username"
+        placeholder="Masukkan username" required maxlength="100">
+
+      <label for="password">Password</label>
+      <div class="pw">
+        <input id="password" type="password" autocomplete="current-password"
+          placeholder="Masukkan password" required>
+        <button class="toggle" id="togglePassword" type="button">LIHAT</button>
+      </div>
+
+      <button class="primary" id="loginBtn" type="submit">MASUK</button>
+    </form>
+
+    <div id="message" class="message" role="status" aria-live="polite"></div>
+    <footer>SUPABASE LOGIN SYSTEM</footer>
+  </main>
+
+  
+</body>
 </html>
