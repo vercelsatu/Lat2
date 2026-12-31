@@ -5,8 +5,8 @@
 const SUPABASE_URL =
 "https://trpvazwuwcvpcxuqivta.supabase.co";
 
-const SUPABASE_KEY =
-"MASUKKAN_PUBLISHABLE_KEY_ANDA";
+const SUPABASE_KEY ="
+sb_publishable_YzqyXee1k7Cd0FaPFjI0rA_aeHRF6_h";
 
 // ======================================
 // 2. HUBUNGKAN KE SUPABASE
